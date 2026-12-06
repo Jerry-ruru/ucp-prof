@@ -1,0 +1,65 @@
+{
+  "ucp": {
+    "version": "2026-08-25",
+    "services": {
+      "dev.ucp.shopping": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/overview/",
+          "transport": "mcp",
+          "schema": "https://ucp.dev/2026-08-25/services/shopping/mcp.openrpc.json"
+        }
+      ]
+    },
+    "payment_handlers": {},
+    "capabilities": {
+      "dev.ucp.shopping.order": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/shopping/order",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/order.json",
+          "config": {
+            "webhook_url": "https://example.com/hooks"
+          }
+        }
+      ],
+      "dev.ucp.shopping.checkout": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/shopping/checkout",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/checkout.json"
+        }
+      ],
+      "dev.ucp.common.identity_linking": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/common/identity-linking/",
+          "schema": "https://ucp.dev/2026-08-25/schemas/common/identity_linking.json"
+        }
+      ]
+    }
+  },
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "egyg0N3OnmPfIIRk_jhQQ97LYm6isIlxq5dKJCMF3gc",
+      "use": "sig",
+      "key_ops": [
+        "verify"
+      ],
+      "kid": "9_is8ycJ_jdQyqweXA87vpe-LuYQA7SwpM5lDUkwYc4"
+    },
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "JWp7pfI6YGtZzV74bwcbyMP6R8ucY34cVd-jzBsG6Eo",
+      "y": "03ftuCLW_YV7OQ6oX7yulN-n4vEhAd0Qdny6s0dRIBk",
+      "use": "sig",
+      "key_ops": [
+        "verify"
+      ],
+      "kid": "XYS5VTrcTvuc4DAg5iILw7UL4y-n1pHVmm3aMYGRvNU"
+    }
+  ]
+}
